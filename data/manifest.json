@@ -1,11 +1,11 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 · 상징·함축 · 문항 해설 · 해설편 심화",
-  "updatedAt": "2026-12-09 23:08:20 KST",
+  "updatedAt": "2026-12-09 23:09:09 KST",
   "pageCount": 142,
-  "totalParagraphs": 312,
-  "totalQA": 713,
-  "totalExpQA": 49,
+  "totalParagraphs": 315,
+  "totalQA": 721,
+  "totalExpQA": 57,
   "pages": [
     {
       "page": 10,
@@ -432,9 +432,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈어부사시사〉·〈초당춘수곡〉 (05~09번)",
       "summary": "2020년 9월 고1 학력평가 기출문제(07~09번)를 포함한 05~09번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 2,
-      "qaCount": 5,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 8,
+      "expCount": 3
     },
     {
       "page": 43,
@@ -458,9 +458,9 @@
       "type": "작품 지문",
       "title": "훈민가 (정철) / 복선화음록 (작자 미상)",
       "summary": "백성에게 옳은 일·어른 공경·상부상조의 유교적 도리를 가르치는 연시조 〈훈민가〉와, 부지런히 가업을 일으킨 화자와 불효악행으로 패가망신한 괴똥어미를 대비해 딸에게 교훈을 전하는 규방가사 〈복선화음록〉의 행별 문답입니다.",
-      "paragraphCount": 3,
-      "qaCount": 6,
-      "expCount": 0
+      "paragraphCount": 4,
+      "qaCount": 9,
+      "expCount": 3
     },
     {
       "page": 45,
@@ -471,9 +471,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈훈민가〉·〈복선화음록〉 (01~04번)",
       "summary": "2020년 11월 고1 학력평가 기출문제(03~04번)를 포함한 01~04번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 6,
+      "expCount": 2
     },
     {
       "page": 46,
