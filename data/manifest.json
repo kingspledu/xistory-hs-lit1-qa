@@ -1,11 +1,11 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 · 상징·함축 · 문항 해설 · 해설편 심화",
-  "updatedAt": "2026-12-09 23:12:37 KST",
+  "updatedAt": "2026-12-09 23:13:38 KST",
   "pageCount": 142,
-  "totalParagraphs": 333,
-  "totalQA": 761,
-  "totalExpQA": 97,
+  "totalParagraphs": 338,
+  "totalQA": 771,
+  "totalExpQA": 107,
   "pages": [
     {
       "page": 10,
@@ -1043,9 +1043,9 @@
       "type": "작품 지문",
       "title": "확인 문제 04번(〈보석과 여인〉) + 전하 (신명순) (1)",
       "summary": "〈보석과 여인〉 04번 문항 해설과, 극중극 형식으로 신숙주·세조·성삼문의 역사적 입장을 현대적으로 재해석하기 위해 틀극에서 역할을 분담하는 희곡 〈전하〉의 전반부입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 6,
+      "expCount": 2
     },
     {
       "page": 100,
@@ -1069,9 +1069,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈전하〉 (06~09번)",
       "summary": "2021년 3월 고2 학력평가 기출문제(07~09번)를 포함한 06~09번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 6,
+      "expCount": 2
     },
     {
       "page": 102,
@@ -1121,9 +1121,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈선학동 나그네〉 (03~05번)",
       "summary": "2021년 11월 고1 학력평가 기출문제(03~05번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 1,
-      "qaCount": 3,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 5,
+      "expCount": 2
     },
     {
       "page": 106,
@@ -1134,9 +1134,9 @@
       "type": "작품 지문",
       "title": "정비전 (작자 미상) (1)",
       "summary": "여복으로 변장한 태자(주소저)가 관음사 불전에서 정소저와 만나 슬픈 정회를 나누고, 두 사람이 함께 '동전 축사'로 앞날의 길흉을 점치는 장면입니다.",
-      "paragraphCount": 1,
-      "qaCount": 2,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 4,
+      "expCount": 2
     },
     {
       "page": 107,
@@ -1160,9 +1160,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈정비전〉 (09~11번)",
       "summary": "2021년 11월 고1 학력평가 기출문제(09~11번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 1,
-      "qaCount": 3,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 5,
+      "expCount": 2
     },
     {
       "page": 109,
