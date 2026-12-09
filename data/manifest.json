@@ -1,11 +1,11 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 · 상징·함축 · 문항 해설 · 해설편 심화",
-  "updatedAt": "2026-12-09 23:06:40 KST",
+  "updatedAt": "2026-12-09 23:07:30 KST",
   "pageCount": 142,
-  "totalParagraphs": 302,
-  "totalQA": 687,
-  "totalExpQA": 23,
+  "totalParagraphs": 308,
+  "totalQA": 702,
+  "totalExpQA": 38,
   "pages": [
     {
       "page": 10,
@@ -237,9 +237,9 @@
       "type": "작품 지문",
       "title": "춘설(春雪) (정지용) / 첫사랑 (고재종) + 01~02번",
       "summary": "우수절 아침 갑작스레 내린 봄눈과 다가오는 봄의 생동감을 감각적으로 노래한 〈춘설〉과, 눈의 헌신적 도전 끝에 피어난 눈꽃·봄꽃을 사랑에 빗댄 〈첫사랑〉의 행별 문답 및 01~02번 해설입니다.",
-      "paragraphCount": 4,
-      "qaCount": 11,
-      "expCount": 0
+      "paragraphCount": 5,
+      "qaCount": 14,
+      "expCount": 3
     },
     {
       "page": 28,
@@ -250,9 +250,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈춘설〉·〈첫사랑〉 (03~05번)",
       "summary": "2021년 9월 고1 학력평가 기출문제(03~05번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 1,
-      "qaCount": 3,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 5,
+      "expCount": 2
     },
     {
       "page": 29,
@@ -263,9 +263,9 @@
       "type": "작품 지문",
       "title": "분수 (김춘수) / 틈, 사이 (복효근) + 06번",
       "summary": "상승과 추락을 반복하며 한계에 도전하는 분수를 통해 인간 존재의 운명을 노래한 〈분수〉와, 찻잔·콘크리트 벽·인간관계의 '틈, 사이'가 지닌 긍정적 가치를 깨닫는 〈틈, 사이〉의 행별 문답 및 06번 해설입니다.",
-      "paragraphCount": 3,
-      "qaCount": 8,
-      "expCount": 0
+      "paragraphCount": 4,
+      "qaCount": 11,
+      "expCount": 3
     },
     {
       "page": 30,
@@ -276,9 +276,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈분수〉·〈틈, 사이〉 (07~10번)",
       "summary": "2021년 11월 고1 학력평가 기출문제(08~10번)를 포함한 07~10번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 6,
+      "expCount": 2
     },
     {
       "page": 31,
@@ -302,9 +302,9 @@
       "type": "작품 지문",
       "title": "율리유곡 (김광욱) / 보리타작 (정약용)",
       "summary": "속세의 공명·부귀를 잊고 강산에서 유유자적하는 흥취를 노래한 연시조 〈율리유곡〉과, 보리타작하는 농민들의 건강한 노동에서 깨달음을 얻고 벼슬길을 반성하는 한시 〈보리타작〉의 행별·상징 문답입니다.",
-      "paragraphCount": 3,
-      "qaCount": 7,
-      "expCount": 0
+      "paragraphCount": 4,
+      "qaCount": 10,
+      "expCount": 3
     },
     {
       "page": 33,
@@ -328,9 +328,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈율리유곡〉·〈보리타작〉 (01~04번)",
       "summary": "2016년 3월 고1 학력평가 기출문제(02~04번)를 포함한 01~04번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 6,
+      "expCount": 2
     },
     {
       "page": 35,
