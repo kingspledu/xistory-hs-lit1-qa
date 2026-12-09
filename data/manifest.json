@@ -1,10 +1,10 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 문답 · 상징·함축 · 기출 문항 상세 해설집",
-  "updatedAt": "2026-12-09 22:15:13 KST",
-  "pageCount": 46,
-  "totalParagraphs": 109,
-  "totalQA": 254,
+  "updatedAt": "2026-12-09 22:16:52 KST",
+  "pageCount": 53,
+  "totalParagraphs": 120,
+  "totalQA": 280,
   "pages": [
     {
       "page": 10,
@@ -557,6 +557,90 @@
       "summary": "2022년 3월 고1 학력평가 기출문제(02~04번)를 포함한 01~04번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
       "paragraphCount": 2,
       "qaCount": 4
+    },
+    {
+      "page": 56,
+      "file": "data/pages/p056.json",
+      "part": "Ⅱ 소설·극 문학",
+      "step": "[현대 소설]",
+      "day": "Day 07",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈산 너머 남촌〉 (05번 〈보기〉 감상)",
+      "summary": "2022년 3월 고1 학력평가 41번(05번) 〈보기〉를 바탕으로 1980년대 농촌 현실과 영두의 가치관 혼란을 감상하는 문항의 정답과 상세 해설입니다.",
+      "paragraphCount": 1,
+      "qaCount": 2
+    },
+    {
+      "page": 62,
+      "file": "data/pages/p062.json",
+      "part": "Ⅱ 소설·극 문학",
+      "step": "[현대 소설]",
+      "day": "Day 07",
+      "type": "작품 지문",
+      "title": "도도한 생활 (김애란) (1)",
+      "summary": "만두 가게 안 작은방에서 피아노를 치던 유년 시절과, 가세가 기울어 대학 진학을 앞두고 언니의 서울 반지하방으로 피아노를 옮기게 된 상황을 그린 현대 소설입니다.",
+      "paragraphCount": 2,
+      "qaCount": 4
+    },
+    {
+      "page": 63,
+      "file": "data/pages/p063.json",
+      "part": "Ⅱ 소설·극 문학",
+      "step": "[현대 소설]",
+      "day": "Day 07",
+      "type": "작품 지문",
+      "title": "도도한 생활 (김애란) (2) + 06~08번",
+      "summary": "반지하방 계단으로 피아노를 옮기다 미끄러지며 넝쿨무늬가 본드로 붙인 것임을 깨닫고 현실을 각성하는 장면과 06~08번 문항 정답·해설입니다.",
+      "paragraphCount": 2,
+      "qaCount": 6
+    },
+    {
+      "page": 64,
+      "file": "data/pages/p064.json",
+      "part": "Ⅱ 소설·극 문학",
+      "step": "[현대 소설]",
+      "day": "Day 07",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈도도한 생활〉 (09~11번)",
+      "summary": "2021년 3월 고1 학력평가 기출문제(09~11번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
+      "paragraphCount": 1,
+      "qaCount": 3
+    },
+    {
+      "page": 65,
+      "file": "data/pages/p065.json",
+      "part": "Ⅱ 소설·극 문학",
+      "step": "[현대 소설]",
+      "day": "Day 08",
+      "type": "작품 지문",
+      "title": "복덕방 (이태준) (1)",
+      "summary": "일제 강점기, 무용가 딸에게 냉대받으며 돈의 긴요성을 절감하던 안 초시가 박희완 영감에게 들은 부동산 투기 정보로 딸의 3천 원을 투자하게 되는 과정을 그린 현대 소설입니다.",
+      "paragraphCount": 2,
+      "qaCount": 4
+    },
+    {
+      "page": 66,
+      "file": "data/pages/p066.json",
+      "part": "Ⅱ 소설·극 문학",
+      "step": "[현대 소설]",
+      "day": "Day 08",
+      "type": "작품 지문",
+      "title": "복덕방 (이태준) (2) + 01~02번",
+      "summary": "1년 뒤 축항 투자가 사기였음이 드러나 딸에게 외면받고 눈물 흘리는 안 초시의 비극적 결말과 01~02번 문항 정답·해설입니다.",
+      "paragraphCount": 2,
+      "qaCount": 4
+    },
+    {
+      "page": 67,
+      "file": "data/pages/p067.json",
+      "part": "Ⅱ 소설·극 문학",
+      "step": "[현대 소설]",
+      "day": "Day 08",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈복덕방〉 (03~05번)",
+      "summary": "2021년 6월 고1 학력평가 기출문제(03~05번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
+      "paragraphCount": 1,
+      "qaCount": 3
     }
   ]
 }
