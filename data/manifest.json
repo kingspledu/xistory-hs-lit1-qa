@@ -1,11 +1,11 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 · 상징·함축 · 문항 해설 · 해설편 심화",
-  "updatedAt": "2026-12-09 23:09:56 KST",
+  "updatedAt": "2026-12-09 23:10:56 KST",
   "pageCount": 142,
-  "totalParagraphs": 319,
-  "totalQA": 730,
-  "totalExpQA": 66,
+  "totalParagraphs": 323,
+  "totalQA": 740,
+  "totalExpQA": 76,
   "pages": [
     {
       "page": 10,
@@ -627,9 +627,9 @@
       "type": "작품 지문",
       "title": "도도한 생활 (김애란) (1)",
       "summary": "만두 가게 안 작은방에서 피아노를 치던 유년 시절과, 가세가 기울어 대학 진학을 앞두고 언니의 서울 반지하방으로 피아노를 옮기게 된 상황을 그린 현대 소설입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 7,
+      "expCount": 3
     },
     {
       "page": 63,
@@ -653,9 +653,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈도도한 생활〉 (09~11번)",
       "summary": "2021년 3월 고1 학력평가 기출문제(09~11번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 1,
-      "qaCount": 3,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 5,
+      "expCount": 2
     },
     {
       "page": 65,
@@ -666,9 +666,9 @@
       "type": "작품 지문",
       "title": "복덕방 (이태준) (1)",
       "summary": "일제 강점기, 무용가 딸에게 냉대받으며 돈의 긴요성을 절감하던 안 초시가 박희완 영감에게 들은 부동산 투기 정보로 딸의 3천 원을 투자하게 되는 과정을 그린 현대 소설입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 7,
+      "expCount": 3
     },
     {
       "page": 66,
@@ -692,9 +692,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈복덕방〉 (03~05번)",
       "summary": "2021년 6월 고1 학력평가 기출문제(03~05번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 1,
-      "qaCount": 3,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 5,
+      "expCount": 2
     },
     {
       "page": 68,
