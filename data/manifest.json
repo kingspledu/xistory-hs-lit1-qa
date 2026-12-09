@@ -1,11 +1,11 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 · 상징·함축 · 문항 해설 · 해설편 심화",
-  "updatedAt": "2026-12-09 23:11:45 KST",
+  "updatedAt": "2026-12-09 23:12:37 KST",
   "pageCount": 142,
-  "totalParagraphs": 329,
-  "totalQA": 753,
-  "totalExpQA": 89,
+  "totalParagraphs": 333,
+  "totalQA": 761,
+  "totalExpQA": 97,
   "pages": [
     {
       "page": 10,
@@ -874,9 +874,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈춘향전〉 (03~05번)",
       "summary": "2022년 3월 고1 학력평가 기출문제(03~05번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 1,
-      "qaCount": 3,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 5,
+      "expCount": 2
     },
     {
       "page": 85,
@@ -913,9 +913,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈태원지〉 (08~10번)",
       "summary": "2021년 9월 고1 학력평가 기출문제(08~10번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 1,
-      "qaCount": 3,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 5,
+      "expCount": 2
     },
     {
       "page": 88,
@@ -978,9 +978,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈각설탕〉 (01~03번)",
       "summary": "2016년 3월 고1 학력평가 기출문제(02~03번)를 포함한 01~03번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 1,
-      "qaCount": 3,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 5,
+      "expCount": 2
     },
     {
       "page": 95,
@@ -1004,9 +1004,9 @@
       "type": "작품 지문",
       "title": "역마 (김동리 원작, 홍윤정·동희선 각색) (2) + 04~07번",
       "summary": "어머니 옥화의 만류를 뒤로하고 꽹과리와 책을 보따리에 메고 역마살의 운명을 수용하며 길을 떠나는 성기의 결말(#108)과 04~07번 문항 정답·해설입니다.",
-      "paragraphCount": 2,
-      "qaCount": 6,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 8,
+      "expCount": 2
     },
     {
       "page": 97,
