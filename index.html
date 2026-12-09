@@ -20,7 +20,7 @@
       <div class="sidebar-header">
         <div class="brand-tag">NEW 자이스토리 고등 국어</div>
         <h1 class="brand-title">고등 국어 문학 독해 1</h1>
-        <p class="brand-sub">문단·행별 이해 문답 · 상징·함축 · 문항 해설</p>
+        <p class="brand-sub">문단·행별 이해 · 상징·함축 · 문항 해설 · 해설편 심화</p>
 
         <div class="stats-grid">
           <div class="stat-box">
@@ -92,9 +92,14 @@
           <div class="study-toolbar">
             <button id="revealAllBtn" class="btn btn-primary">정답 모두 보기</button>
             <button id="hideAllBtn" class="btn btn-secondary">정답 모두 가리기</button>
+            <div class="source-filter-row" id="sourceFilters" role="group" aria-label="문답 출처 필터">
+              <button class="source-chip active" data-source="all" type="button">전체 보기</button>
+              <button class="source-chip" data-source="main" type="button">본문 문답만</button>
+              <button class="source-chip source-chip-exp" data-source="explanation" type="button">해설편 심화만</button>
+            </div>
             <label class="toggle-label">
               <input type="checkbox" id="showEvidenceToggle" checked />
-              <span>지문 근거 함께 표시</span>
+              <span>근거 함께 표시</span>
             </label>
           </div>
         </header>

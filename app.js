@@ -7,6 +7,7 @@ const state = {
   currentPageData: null,
   partFilter: "all",
   typeFilter: "all",
+  sourceFilter: "all",
   searchQuery: "",
   showEvidence: true,
   checkedSet: new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]")),
@@ -36,6 +37,7 @@ const els = {
   paragraphsContainer: document.getElementById("paragraphsContainer"),
   revealAllBtn: document.getElementById("revealAllBtn"),
   hideAllBtn: document.getElementById("hideAllBtn"),
+  sourceFilters: document.getElementById("sourceFilters"),
   showEvidenceToggle: document.getElementById("showEvidenceToggle"),
   prevPageBtn: document.getElementById("prevPageBtn"),
   nextPageBtn: document.getElementById("nextPageBtn"),
@@ -139,6 +141,7 @@ function renderSidebarList() {
     const isActive = p.page === state.currentPageNum;
     const paraDoneCount = countCheckedForPage(p.page);
     const doneMark = paraDoneCount > 0 ? `<span class="done-dot">✓${paraDoneCount}</span>` : "";
+    const expMark = p.expCount > 0 ? `<span class="exp-dot">+해설 ${p.expCount}</span>` : "";
     html += `
       <button class="page-item ${isActive ? "active" : ""}" data-page="${p.page}">
         <span class="page-item-num">p.${p.page}</span>
@@ -148,6 +151,7 @@ function renderSidebarList() {
             <span>${escapeHtml(p.day || p.type)}</span>
             <span>·</span>
             <span>문답 ${p.qaCount}개</span>
+            ${expMark}
             ${doneMark}
           </div>
         </div>
@@ -217,13 +221,32 @@ function renderPage(data) {
   els.pageFooterInfo.textContent = `${idx + 1} / ${pages.length} 페이지 (p.${data.page})`;
 
   let html = "";
-  (data.paragraphs || []).forEach((para, pIdx) => {
+  const visibleParas = (data.paragraphs || []).filter((para) => {
+    const isExp = para.source === "explanation";
+    if (state.sourceFilter === "main") return !isExp;
+    if (state.sourceFilter === "explanation") return isExp;
+    return true;
+  });
+
+  if (visibleParas.length === 0) {
+    els.paragraphsContainer.innerHTML = `<div class="source-empty-msg">선택한 필터 조건(${state.sourceFilter === "explanation" ? "해설편 심화만" : "본문 문답만"})에 해당하는 문답이 이 페이지에는 없습니다.</div>`;
+    return;
+  }
+
+  visibleParas.forEach((para, pIdx) => {
+    const isExp = para.source === "explanation";
     const checkKey = `p${data.page}-${para.id || pIdx}`;
     const isChecked = state.checkedSet.has(checkKey);
+    const evidenceTitle = isExp ? "해설 근거:" : "지문 근거:";
+    const expBadgeHtml = isExp && para.expPages
+      ? `<span class="exp-page-badge">📖 ${escapeHtml(para.expPages)}</span>`
+      : "";
     const qaHtml = (para.qa || [])
       .map((item, qIdx) => {
-        const tag = item.tag || "";
-        const tagClass = tag.includes("상징") || tag.includes("함축")
+        const tag = item.tag || (isExp ? "해설편 심화" : "");
+        const tagClass = tag.includes("해설편")
+          ? "tag-exp"
+          : tag.includes("상징") || tag.includes("함축")
           ? "tag-symbol"
           : tag.includes("문항") || tag.includes("문제")
           ? "tag-problem"
@@ -248,7 +271,7 @@ function renderPage(data) {
           }
           ${
             item.evidence
-              ? `<div class="qa-evidence ${state.showEvidence ? "" : "hidden"}"><strong>지문 근거:</strong> ${escapeHtml(item.evidence)}</div>`
+              ? `<div class="qa-evidence ${state.showEvidence ? "" : "hidden"}"><strong>${evidenceTitle}</strong> ${escapeHtml(item.evidence)}</div>`
               : ""
           }
         </div>
@@ -258,10 +281,11 @@ function renderPage(data) {
       .join("");
 
     html += `
-      <div class="para-card">
+      <div class="para-card ${isExp ? "para-explanation" : ""}">
         <div class="para-header">
           <div class="para-title-wrap">
             <span class="para-label">${escapeHtml(para.label)}</span>
+            ${expBadgeHtml}
             <h3 class="para-topic">${escapeHtml(para.topic)}</h3>
           </div>
           <button class="check-btn ${isChecked ? "checked" : ""}" data-check-key="${checkKey}" type="button">
@@ -340,6 +364,17 @@ function bindEvents() {
     els.paragraphsContainer.querySelectorAll(".answer-box").forEach((b) => b.classList.add("hidden"));
     els.paragraphsContainer.querySelectorAll(".answer-toggle").forEach((t) => (t.textContent = "정답 보기"));
   });
+
+  if (els.sourceFilters) {
+    els.sourceFilters.addEventListener("click", (e) => {
+      const btn = e.target.closest(".source-chip");
+      if (!btn) return;
+      els.sourceFilters.querySelectorAll(".source-chip").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.sourceFilter = btn.dataset.source;
+      if (state.currentPageData) renderPage(state.currentPageData);
+    });
+  }
 
   els.showEvidenceToggle.addEventListener("change", (e) => {
     state.showEvidence = e.target.checked;
