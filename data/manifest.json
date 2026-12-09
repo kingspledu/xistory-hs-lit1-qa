@@ -1,10 +1,10 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 문답 · 상징·함축 · 기출 문항 상세 해설집",
-  "updatedAt": "2026-12-09 22:05:49 KST",
-  "pageCount": 12,
-  "totalParagraphs": 31,
-  "totalQA": 74,
+  "updatedAt": "2026-12-09 22:07:53 KST",
+  "pageCount": 17,
+  "totalParagraphs": 45,
+  "totalQA": 111,
   "pages": [
     {
       "page": 10,
@@ -149,6 +149,66 @@
       "summary": "2021년 3월 고1 학력평가 기출문제를 포함한 07~10번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
       "paragraphCount": 2,
       "qaCount": 4
+    },
+    {
+      "page": 22,
+      "file": "data/pages/p022.json",
+      "part": "Ⅰ 시",
+      "step": "[현대시]",
+      "day": "Day 02",
+      "type": "작품 지문",
+      "title": "성탄제 (김종길) / 수(繡)의 비밀 (한용운)",
+      "summary": "어린 시절 열병을 앓던 밤 눈 속을 헤치고 산수유 열매를 따 오신 아버지의 사랑을 회상하는 〈성탄제〉와, 님을 향한 끝없는 기다림과 사랑을 수놓기에 빗댄 〈수의 비밀〉의 행별·상징 문답입니다.",
+      "paragraphCount": 4,
+      "qaCount": 12
+    },
+    {
+      "page": 23,
+      "file": "data/pages/p023.json",
+      "part": "Ⅰ 시",
+      "step": "[현대시]",
+      "day": "Day 02",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈성탄제〉·〈수의 비밀〉 (01~05번)",
+      "summary": "2021년 6월 고1 학력평가 기출문제를 포함한 01~05번 문항의 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
+      "paragraphCount": 2,
+      "qaCount": 5
+    },
+    {
+      "page": 24,
+      "file": "data/pages/p024.json",
+      "part": "Ⅰ 시",
+      "step": "[현대시]",
+      "day": "Day 02",
+      "type": "작품 지문",
+      "title": "초록 기쁨-봄 숲에서 (정현종) / 오월 (김영랑) + 06번",
+      "summary": "봄 숲에서 해·하늘·나무·흙이 어우러지는 생명력과 기쁨을 찬미하는 〈초록 기쁨-봄 숲에서〉와, 오월 시골 들판의 생동감과 정감을 그린 〈오월〉의 행별 문답 및 06번 해설입니다.",
+      "paragraphCount": 3,
+      "qaCount": 9
+    },
+    {
+      "page": 25,
+      "file": "data/pages/p025.json",
+      "part": "Ⅰ 시",
+      "step": "[현대시]",
+      "day": "Day 02",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈초록 기쁨-봄 숲에서〉·〈오월〉 (07~11번)",
+      "summary": "2020년 6월 고1 학력평가 기출문제를 포함한 07~11번 문항의 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
+      "paragraphCount": 2,
+      "qaCount": 5
+    },
+    {
+      "page": 26,
+      "file": "data/pages/p026.json",
+      "part": "Ⅰ 시",
+      "step": "[현대시]",
+      "day": "Day 02",
+      "type": "문학 용어 특강",
+      "title": "문학 용어 특강 01 — 화자와 중심 대상, 화자의 상황/정서/태도 + 개념 TEST",
+      "summary": "화자·청자·중심 대상, 표면적/이면적 화자, 감정 이입과 객관적 상관물, 화자의 어조 5종을 정리하고 개념 TEST(01~02번)로 확인하는 페이지입니다.",
+      "paragraphCount": 3,
+      "qaCount": 6
     }
   ]
 }
