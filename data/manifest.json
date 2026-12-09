@@ -1,11 +1,11 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 · 상징·함축 · 문항 해설 · 해설편 심화",
-  "updatedAt": "2026-12-09 23:10:56 KST",
+  "updatedAt": "2026-12-09 23:11:45 KST",
   "pageCount": 142,
-  "totalParagraphs": 323,
-  "totalQA": 740,
-  "totalExpQA": 76,
+  "totalParagraphs": 329,
+  "totalQA": 753,
+  "totalExpQA": 89,
   "pages": [
     {
       "page": 10,
@@ -705,9 +705,9 @@
       "type": "작품 지문",
       "title": "여덟 개의 모자로 남은 당신 (박완서) (1)",
       "summary": "암 투병 끝에 세상을 떠난 남편의 유품 중 여덟 개의 모자만은 모두 간직한 '나'가, 방사선 치료와 막내가 사 온 마지막 장고 모자에 얽힌 기억을 회상하는 현대 소설입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 7,
+      "expCount": 3
     },
     {
       "page": 69,
@@ -731,9 +731,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈여덟 개의 모자로 남은 당신〉 (09~11번)",
       "summary": "2021년 9월 고1 학력평가 기출문제(09~11번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 1,
-      "qaCount": 3,
-      "expCount": 0
+      "paragraphCount": 2,
+      "qaCount": 5,
+      "expCount": 2
     },
     {
       "page": 71,
@@ -757,9 +757,9 @@
       "type": "작품 지문",
       "title": "흥부전 (작자 미상) (1)",
       "summary": "온갖 품팔이로도 가난을 면치 못하던 흥부 부부가 다친 제비를 치료해 주고, 이듬해 제비가 물어 온 보은박을 타서 큰 재물을 얻게 되는 장면입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 6,
+      "expCount": 2
     },
     {
       "page": 73,
@@ -796,9 +796,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈흥부전〉 (01~05번)",
       "summary": "2021년 6월 고1 학력평가 기출문제(02~05번)를 포함한 01~05번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 2,
-      "qaCount": 5,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 7,
+      "expCount": 2
     },
     {
       "page": 79,
@@ -809,9 +809,9 @@
       "type": "작품 지문",
       "title": "토공전 (작자 미상) (1)",
       "summary": "만수산에서 지내던 토끼가 용왕의 고발로 천상 백옥경에 잡혀가 옥황상제 앞에서 용왕([A])과 토끼([B])가 각자의 입장을 진술하는 장면입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 6,
+      "expCount": 2
     },
     {
       "page": 80,
@@ -835,9 +835,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈토공전〉 (08~11번)",
       "summary": "2021년 3월 고1 학력평가 기출문제(08~11번)의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 6,
+      "expCount": 2
     },
     {
       "page": 82,
