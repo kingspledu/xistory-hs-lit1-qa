@@ -1,11 +1,11 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 · 상징·함축 · 문항 해설 · 해설편 심화",
-  "updatedAt": "2026-12-09 23:09:09 KST",
+  "updatedAt": "2026-12-09 23:09:56 KST",
   "pageCount": 142,
-  "totalParagraphs": 315,
-  "totalQA": 721,
-  "totalExpQA": 57,
+  "totalParagraphs": 319,
+  "totalQA": 730,
+  "totalExpQA": 66,
   "pages": [
     {
       "page": 10,
@@ -484,9 +484,9 @@
       "type": "작품 지문",
       "title": "확인 문제 05~06번 + 사미인곡(思美人曲) (정철)",
       "summary": "〈훈민가〉·〈복선화음록〉의 05~06번 문항 해설과, 천상에서 하계로 내려온 여성 화자가 임(임금)을 변함없이 그리워하는 정철의 가사 〈사미인곡〉 행별·상징 문답입니다.",
-      "paragraphCount": 3,
-      "qaCount": 6,
-      "expCount": 0
+      "paragraphCount": 4,
+      "qaCount": 8,
+      "expCount": 2
     },
     {
       "page": 47,
@@ -497,9 +497,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈사미인곡〉 (07~11번)",
       "summary": "2013년 11월 고1 학력평가 기출문제(09~11번)를 포함한 07~11번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 2,
-      "qaCount": 5,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 7,
+      "expCount": 2
     },
     {
       "page": 48,
@@ -562,9 +562,9 @@
       "type": "작품 지문",
       "title": "산 너머 남촌 (이문구) (1)",
       "summary": "채소 정보통이자 밭떼기 장수인 권중만과 농민 영두의 대화 속에서, 숙전 채소에 황토(놀랜흙)를 묻혀 무공해 개간지 채소로 위조하려 하자 영두가 모욕감을 느끼는 장면입니다.",
-      "paragraphCount": 2,
-      "qaCount": 5,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 8,
+      "expCount": 3
     },
     {
       "page": 53,
@@ -601,9 +601,9 @@
       "type": "확인 문제",
       "title": "확인 문제 — 〈산 너머 남촌〉 (01~04번)",
       "summary": "2022년 3월 고1 학력평가 기출문제(02~04번)를 포함한 01~04번 문항의 공식 정답과 상세 해설(왜 정답 / 왜 오답) 및 지문 근거입니다.",
-      "paragraphCount": 2,
-      "qaCount": 4,
-      "expCount": 0
+      "paragraphCount": 3,
+      "qaCount": 6,
+      "expCount": 2
     },
     {
       "page": 56,
