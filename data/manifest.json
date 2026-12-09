@@ -1,7 +1,7 @@
 {
   "bookTitle": "자이스토리 고등 국어 문학 독해 1",
   "subtitle": "문단·행별 이해 문답 · 상징·함축 · 기출 문항 상세 해설집",
-  "updatedAt": "2026-12-09 22:39:39 KST",
+  "updatedAt": "2026-12-09 22:40:51 KST",
   "pageCount": 142,
   "totalParagraphs": 294,
   "totalQA": 664,
@@ -1221,7 +1221,7 @@
     {
       "page": 126,
       "file": "data/pages/p126.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 15",
       "type": "지문 분석 특강",
@@ -1233,7 +1233,7 @@
     {
       "page": 127,
       "file": "data/pages/p127.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 15",
       "type": "지문 분석 특강",
@@ -1245,7 +1245,7 @@
     {
       "page": 128,
       "file": "data/pages/p128.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 15",
       "type": "확인 문제",
@@ -1257,7 +1257,7 @@
     {
       "page": 129,
       "file": "data/pages/p129.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 15",
       "type": "확인 문제",
@@ -1269,7 +1269,7 @@
     {
       "page": 134,
       "file": "data/pages/p134.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 15",
       "type": "작품 지문",
@@ -1281,7 +1281,7 @@
     {
       "page": 135,
       "file": "data/pages/p135.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 15",
       "type": "확인 문제",
@@ -1293,7 +1293,7 @@
     {
       "page": 136,
       "file": "data/pages/p136.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 16",
       "type": "작품 지문",
@@ -1305,7 +1305,7 @@
     {
       "page": 137,
       "file": "data/pages/p137.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 16",
       "type": "확인 문제",
@@ -1317,7 +1317,7 @@
     {
       "page": 138,
       "file": "data/pages/p138.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 16",
       "type": "확인 문제",
@@ -1329,7 +1329,7 @@
     {
       "page": 139,
       "file": "data/pages/p139.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 16",
       "type": "작품 지문",
@@ -1341,7 +1341,7 @@
     {
       "page": 140,
       "file": "data/pages/p140.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 16",
       "type": "확인 문제",
@@ -1353,7 +1353,7 @@
     {
       "page": 141,
       "file": "data/pages/p141.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 16",
       "type": "확인 문제",
@@ -1365,7 +1365,7 @@
     {
       "page": 142,
       "file": "data/pages/p142.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 16",
       "type": "문학 용어 특강",
@@ -1377,7 +1377,7 @@
     {
       "page": 143,
       "file": "data/pages/p143.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "작품 지문",
@@ -1389,7 +1389,7 @@
     {
       "page": 144,
       "file": "data/pages/p144.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "작품 지문",
@@ -1401,7 +1401,7 @@
     {
       "page": 145,
       "file": "data/pages/p145.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "확인 문제",
@@ -1413,7 +1413,7 @@
     {
       "page": 146,
       "file": "data/pages/p146.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "확인 문제",
@@ -1425,7 +1425,7 @@
     {
       "page": 147,
       "file": "data/pages/p147.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "작품 지문",
@@ -1437,7 +1437,7 @@
     {
       "page": 148,
       "file": "data/pages/p148.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "작품 지문",
@@ -1449,7 +1449,7 @@
     {
       "page": 149,
       "file": "data/pages/p149.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "확인 문제",
@@ -1461,7 +1461,7 @@
     {
       "page": 150,
       "file": "data/pages/p150.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "확인 문제",
@@ -1473,7 +1473,7 @@
     {
       "page": 151,
       "file": "data/pages/p151.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "문학 용어 특강",
@@ -1485,7 +1485,7 @@
     {
       "page": 152,
       "file": "data/pages/p152.json",
-      "part": "Ⅲ. 갈래 복합",
+      "part": "Ⅲ 갈래 복합",
       "step": "유형 연습",
       "day": "DAY 17",
       "type": "문학 용어 특강",
@@ -1497,7 +1497,7 @@
     {
       "page": 154,
       "file": "data/pages/p154.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 18",
       "type": "실전 모의고사",
@@ -1509,7 +1509,7 @@
     {
       "page": 155,
       "file": "data/pages/p155.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 18",
       "type": "실전 모의고사",
@@ -1521,7 +1521,7 @@
     {
       "page": 156,
       "file": "data/pages/p156.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 18",
       "type": "실전 모의고사",
@@ -1533,7 +1533,7 @@
     {
       "page": 157,
       "file": "data/pages/p157.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 18",
       "type": "실전 모의고사",
@@ -1545,7 +1545,7 @@
     {
       "page": 158,
       "file": "data/pages/p158.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 18",
       "type": "실전 모의고사",
@@ -1557,7 +1557,7 @@
     {
       "page": 159,
       "file": "data/pages/p159.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 18",
       "type": "실전 모의고사",
@@ -1569,7 +1569,7 @@
     {
       "page": 160,
       "file": "data/pages/p160.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 18",
       "type": "실전 모의고사",
@@ -1581,7 +1581,7 @@
     {
       "page": 161,
       "file": "data/pages/p161.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 18",
       "type": "실전 모의고사",
@@ -1593,7 +1593,7 @@
     {
       "page": 162,
       "file": "data/pages/p162.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
@@ -1605,7 +1605,7 @@
     {
       "page": 163,
       "file": "data/pages/p163.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
@@ -1617,7 +1617,7 @@
     {
       "page": 164,
       "file": "data/pages/p164.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
@@ -1629,7 +1629,7 @@
     {
       "page": 165,
       "file": "data/pages/p165.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
@@ -1641,7 +1641,7 @@
     {
       "page": 166,
       "file": "data/pages/p166.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
@@ -1653,7 +1653,7 @@
     {
       "page": 167,
       "file": "data/pages/p167.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
@@ -1665,7 +1665,7 @@
     {
       "page": 168,
       "file": "data/pages/p168.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
@@ -1677,7 +1677,7 @@
     {
       "page": 169,
       "file": "data/pages/p169.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
@@ -1689,7 +1689,7 @@
     {
       "page": 170,
       "file": "data/pages/p170.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
@@ -1701,7 +1701,7 @@
     {
       "page": 171,
       "file": "data/pages/p171.json",
-      "part": "Ⅳ. 문학 실전 모의고사",
+      "part": "Ⅳ 문학 실전 모의고사",
       "step": "실전 모의고사",
       "day": "DAY 19",
       "type": "실전 모의고사",
