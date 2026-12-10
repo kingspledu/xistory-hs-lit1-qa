@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Xistory HS Lit1 Page Q&A Schema",
+  "type": "object",
+  "required": ["page", "part", "step", "day", "type", "title", "summary", "paragraphs"],
+  "properties": {
+    "page": { "type": "integer", "minimum": 1 },
+    "part": {
+      "type": "string",
+      "enum": ["Ⅰ 시", "Ⅱ 소설·극 문학", "Ⅲ 갈래 복합", "Ⅳ 문학 실전 모의고사"]
+    },
+    "step": { "type": "string" },
+    "day": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": [
+        "단원 도입",
+        "작품 지문",
+        "지문 분석 특강",
+        "문제 풀이 특강",
+        "확인 문제",
+        "문학 용어 특강",
+        "실전 모의고사"
+      ]
+    },
+    "title": { "type": "string" },
+    "summary": { "type": "string" },
+    "paragraphs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "topic", "qa"],
+        "properties": {
+          "id": { "type": "string", "description": "Unique ID within the page (e.g., p012-1 or p012-exp)" },
+          "source": {
+            "type": "string",
+            "enum": ["main", "explanation"],
+            "description": "Omit or 'main' for main textbook Q&A; 'explanation' for explanation-book Q&A blocks (rendered in distinct indigo style)"
+          },
+          "expPages": {
+            "type": "string",
+            "description": "Explanation-book page reference shown on indigo badge (e.g., '해설 p.2~3')"
+          },
+          "label": { "type": "string" },
+          "topic": { "type": "string" },
+          "qa": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["q", "a", "evidence"],
+              "properties": {
+                "tag": {
+                  "type": "string",
+                  "enum": ["행별 이해", "상징·함축", "교재 문항", "해설편 심화"]
+                },
+                "q": { "type": "string" },
+                "a": { "type": "string" },
+                "explanation": {
+                  "type": "string",
+                  "description": "Required when tag is '교재 문항'. Format: '[왜 정답?] ...\\n[왜 오답?] ...'"
+                },
+                "evidence": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

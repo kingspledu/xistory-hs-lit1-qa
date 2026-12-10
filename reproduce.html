@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>작업 전체 내역 &amp; 재현 리소스 · 자이스토리 고등 국어 문학 독해 1</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .repro-wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 24px 72px;
+    }
+    .repro-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .repro-hero {
+      background: linear-gradient(135deg, #ecfdf5 0%, #eef2ff 100%);
+      border: 1.5px solid #c7d2fe;
+      border-radius: 16px;
+      padding: 28px 28px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+    .repro-hero h1 {
+      margin: 8px 0 8px;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .repro-hero p {
+      margin: 0 0 18px;
+      color: var(--text-sub);
+      font-size: 15px;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+    .kpi-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-align: center;
+    }
+    .kpi-num {
+      display: block;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .kpi-card.kpi-exp .kpi-num {
+      color: var(--exp);
+    }
+    .kpi-label {
+      font-size: 12px;
+      color: var(--text-sub);
+      font-weight: 600;
+    }
+    .repro-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+    .repro-section h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .repro-section h3 {
+      margin: 18px 0 8px;
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .resource-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      background: var(--surface-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .resource-card.exp-accent {
+      border-color: var(--exp-border);
+      background: #fafaff;
+    }
+    .resource-name {
+      font-weight: 800;
+      font-size: 14.5px;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .resource-desc {
+      font-size: 13px;
+      color: var(--text-sub);
+      margin: 0;
+    }
+    .resource-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+    .mini-link {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--primary);
+    }
+    .mini-link:hover {
+      background: var(--primary-soft);
+      border-color: #bbf7d0;
+    }
+    .mini-link.exp {
+      color: var(--exp);
+      border-color: var(--exp-border);
+    }
+    .mini-link.exp:hover {
+      background: var(--exp-soft);
+    }
+    .code-wrap {
+      position: relative;
+      margin: 10px 0 14px;
+    }
+    pre.code-box {
+      margin: 0;
+      padding: 14px 16px;
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 10px;
+      font-size: 12.8px;
+      line-height: 1.6;
+      overflow-x: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .copy-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      border-radius: 7px;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .copy-btn:hover {
+      background: #334155;
+    }
+    .repro-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin-top: 8px;
+    }
+    .repro-table th, .repro-table td {
+      border: 1px solid var(--border);
+      padding: 9px 11px;
+      text-align: left;
+    }
+    .repro-table th {
+      background: var(--surface-soft);
+      font-weight: 800;
+    }
+    .notice-box {
+      background: var(--amber-soft);
+      border: 1px solid #fde68a;
+      color: #78350f;
+      border-radius: 11px;
+      padding: 13px 16px;
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+    .step-list {
+      padding-left: 20px;
+      margin: 8px 0;
+      font-size: 14.5px;
+    }
+    .step-list li {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="repro-wrap">
+    <nav class="repro-nav">
+      <a href="index.html" class="btn btn-primary" style="text-decoration:none;">← 문답 학습 페이지로 돌아가기</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="https://github.com/kingspledu/xistory-hs-lit1-qa" target="_blank" rel="noopener" class="btn btn-secondary" style="text-decoration:none;">GitHub 저장소 ↗</a>
+        <a href="https://kingspledu.github.io/xistory-lit3-qa/" target="_blank" rel="noopener" class="btn btn-ghost" style="text-decoration:none;">연계: 자이스토리 3권 ↗</a>
+      </div>
+    </nav>
+
+    <header class="repro-hero">
+      <div class="hero-badges">
+        <span class="page-num-badge">재현 가이드 &amp; 리소스</span>
+        <span class="type-badge">오픈소스 파이프라인</span>
+        <span class="exp-page-badge">📖 본문 + 해설편 통합</span>
+      </div>
+      <h1>작업 전체 내역 및 재현 리소스 허브</h1>
+      <p>『자이스토리 고등 국어 문학 독해 1』 본문(Part Ⅰ~Ⅳ)과 『해설편』 전 범위를 문단·행별 이해 문답집 웹 앱으로 구축·배포한 전체 작업 내역과, 누구나 동일하게 재현할 수 있는 스크립트·스키마·프롬프트 리소스를 공개합니다.</p>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-num" id="kpiPages">142p</span>
+          <span class="kpi-label">전체 페이지</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-num" id="kpiParas">354개</span>
+          <span class="kpi-label">문단·영역 (해설 60 포함)</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-num" id="kpiTotalQA">804개</span>
+          <span class="kpi-label">전체 문답</span>
+        </div>
+        <div class="kpi-card kpi-exp">
+          <span class="kpi-num" id="kpiExpQA">140개</span>
+          <span class="kpi-label">해설편 심화 문답</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="repro-section">
+      <h2>1. 전체 작업 내역 및 구축 결과</h2>
+      <table class="repro-table">
+        <thead>
+          <tr>
+            <th>단계</th>
+            <th>범위 / 구성</th>
+            <th>핵심 산출물</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Phase 1</strong></td>
+            <td>인프라 &amp; 정적 웹 앱 구축</td>
+            <td><code>index.html</code>, <code>style.css</code>, <code>app.js</code> (검색·파트/유형 필터·정답 토글·로컬스토리지 체크), GitHub Pages 공개 배포</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 2</strong></td>
+            <td>본문 전 범위 (Part Ⅰ~Ⅳ, p.10~171)</td>
+            <td>142페이지 · 294문단 · 664문답 (<code>일반</code> 264 · <code>교재 문항</code> 228 · <code>행별 이해</code> 95 · <code>상징·함축</code> 77), Day별 병렬 커밋·배포</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 3</strong></td>
+            <td>해설편 통합 (p.2~189) &amp; 구분 UI</td>
+            <td>보라·인디고 전용 <code>해설편 심화</code> 카드, <code>전체/본문만/해설편만</code> 필터 토글, 사이드바 <code>+해설 N</code> 배지, 60개 심화 블록(140문답) 추가</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 4</strong></td>
+            <td>품질 감사 &amp; 재현 리소스 공개</td>
+            <td><code>audit_qa.py</code> 전수 검증(오류 0건), 이식 가능한 스크립트·JSON 스키마·작성 가이드·작업 기록·본 페이지 공개</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>연계 완료 프로젝트</h3>
+      <ul class="step-list">
+        <li><strong>Project 1 (중등 3권 문학독해 문학용어)</strong>: <a href="https://kingspledu.github.io/xistory-lit3-qa/" target="_blank" rel="noopener">https://kingspledu.github.io/xistory-lit3-qa/</a> (169페이지 · 592문단 · 1,562문답)</li>
+        <li><strong>Project 2 (고등국어 문학독해 1 + 해설편)</strong>: <a href="https://kingspledu.github.io/xistory-hs-lit1-qa/" target="_blank" rel="noopener">https://kingspledu.github.io/xistory-hs-lit1-qa/</a> (142페이지 · 354문단 · 804문답)</li>
+      </ul>
+    </section>
+
+    <section class="repro-section">
+      <h2>2. 재현에 필요한 모든 리소스 &amp; 스크립트</h2>
+      <p style="margin-top:0;color:var(--text-sub);font-size:14px;">아래 모든 파일은 현재 GitHub 저장소와 GitHub Pages에 공개되어 있어 바로 열람·다운로드할 수 있습니다.</p>
+
+      <div class="resource-grid">
+        <div class="resource-card">
+          <div>
+            <div class="resource-name">scripts/render_pdf.py</div>
+            <p class="resource-desc">스캔본 교재·해설편 PDF를 로컬 JPEG 이미지로 일괄 렌더링하는 Python CLI (PyMuPDF 기반).</p>
+          </div>
+          <div class="resource-links">
+            <a class="mini-link" href="scripts/render_pdf.py" target="_blank">원본 보기</a>
+            <a class="mini-link" href="https://github.com/kingspledu/xistory-hs-lit1-qa/blob/main/scripts/render_pdf.py" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="resource-card exp-accent">
+          <div>
+            <div class="resource-name">scripts/exp_helper.py</div>
+            <p class="resource-desc">기존 본문 문답을 보존하면서 <code>source: "explanation"</code> 해설편 심화 블록을 안전하게 병합하는 헬퍼.</p>
+          </div>
+          <div class="resource-links">
+            <a class="mini-link exp" href="scripts/exp_helper.py" target="_blank">원본 보기</a>
+            <a class="mini-link exp" href="https://github.com/kingspledu/xistory-hs-lit1-qa/blob/main/scripts/exp_helper.py" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="resource-card">
+          <div>
+            <div class="resource-name">scripts/audit_qa.py</div>
+            <p class="resource-desc">전체 <code>data/pages/p*.json</code>의 문법·필수 필드·문단당 문답 수·해설 누락·필터 일치를 전수 감사.</p>
+          </div>
+          <div class="resource-links">
+            <a class="mini-link" href="scripts/audit_qa.py" target="_blank">원본 보기</a>
+            <a class="mini-link" href="https://github.com/kingspledu/xistory-hs-lit1-qa/blob/main/scripts/audit_qa.py" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="resource-card">
+          <div>
+            <div class="resource-name">scripts/build_manifest.py</div>
+            <p class="resource-desc">전체 페이지 JSON을 스캔해 <code>data/manifest.json</code>(통계·목차·해설 문답 수)을 자동 생성.</p>
+          </div>
+          <div class="resource-links">
+            <a class="mini-link" href="scripts/build_manifest.py" target="_blank">원본 보기</a>
+            <a class="mini-link" href="https://github.com/kingspledu/xistory-hs-lit1-qa/blob/main/scripts/build_manifest.py" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="resource-card">
+          <div>
+            <div class="resource-name">scripts/publish.ps1 &amp; publish.sh</div>
+            <p class="resource-desc">Windows PowerShell 및 macOS/Linux에서 검증 → 매니페스트 빌드 → 커밋 → GitHub Pages 푸시 원클릭 스크립트.</p>
+          </div>
+          <div class="resource-links">
+            <a class="mini-link" href="scripts/publish.ps1" target="_blank">publish.ps1</a>
+            <a class="mini-link" href="scripts/publish.sh" target="_blank">publish.sh</a>
+          </div>
+        </div>
+
+        <div class="resource-card exp-accent">
+          <div>
+            <div class="resource-name">docs/schema.json</div>
+            <p class="resource-desc">본문 문답과 해설편 심화 문답, 태그(<code>행별 이해</code>·<code>상징·함축</code>·<code>교재 문항</code>·<code>해설편 심화</code>)의 공식 JSON Schema.</p>
+          </div>
+          <div class="resource-links">
+            <a class="mini-link exp" href="docs/schema.json" target="_blank">스키마 열기</a>
+            <a class="mini-link exp" href="data/manifest.json" target="_blank">manifest.json</a>
+          </div>
+        </div>
+
+        <div class="resource-card">
+          <div>
+            <div class="resource-name">docs/authoring-guide.md</div>
+            <p class="resource-desc">문답 작성 5대 원칙, AI 에이전트 재현 프롬프트 템플릿, 해설편 병합 코드 예시.</p>
+          </div>
+          <div class="resource-links">
+            <a class="mini-link" href="docs/authoring-guide.md" target="_blank">원본 보기</a>
+            <a class="mini-link" href="https://github.com/kingspledu/xistory-hs-lit1-qa/blob/main/docs/authoring-guide.md" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="resource-card">
+          <div>
+            <div class="resource-name">docs/WORKLOG.md &amp; requirements.txt</div>
+            <p class="resource-desc">전체 작업 이력, 최종 데이터 통계, Python 패키지 의존성 목록 및 <code>.gitignore</code> 규칙.</p>
+          </div>
+          <div class="resource-links">
+            <a class="mini-link" href="docs/WORKLOG.md" target="_blank">WORKLOG.md</a>
+            <a class="mini-link" href="requirements.txt" target="_blank">requirements.txt</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice-box">
+        <strong>저작권 안내:</strong> 상업 교재의 원본 PDF 및 스캔 렌더링 JPEG 파일은 저작권 보호를 위해 <code>.gitignore</code>로 제외되어 공개 저장소에 포함되지 않습니다. 재현 시 보유하신 로컬 PDF를 <code>scripts/render_pdf.py</code>로 변환하여 사용해 주세요.
+      </div>
+    </section>
+
+    <section class="repro-section">
+      <h2>3. 단계별 재현 명령어 (Quickstart)</h2>
+
+      <h3>① 저장소 클론 및 로컬 미리보기</h3>
+      <div class="code-wrap">
+        <button class="copy-btn" type="button" data-copy="cmd1">복사</button>
+        <pre class="code-box" id="cmd1">git clone https://github.com/kingspledu/xistory-hs-lit1-qa.git
+cd xistory-hs-lit1-qa
+python -m http.server 8000
+# 브라우저에서 http://localhost:8000 접속</pre>
+      </div>
+
+      <h3>② 새 교재·해설편 PDF 렌더링 및 검증·배포</h3>
+      <div class="code-wrap">
+        <button class="copy-btn" type="button" data-copy="cmd2">복사</button>
+        <pre class="code-box" id="cmd2">pip install -r requirements.txt
+
+# 1) 로컬 PDF → JPEG 렌더링 (공개 저장소에는 커밋되지 않음)
+python scripts/render_pdf.py "/path/to/main_book.pdf" --out rendered_pages/main --dpi 115 --prefix p
+python scripts/render_pdf.py "/path/to/answer_book.pdf" --out rendered_pages/ans --dpi 115 --prefix ans_p
+
+# 2) data/pages/pXXX.json 작성 후 전수 감사 &amp; 매니페스트 갱신
+python scripts/audit_qa.py
+python scripts/build_manifest.py
+
+# 3) GitHub Pages 배포 (Windows PowerShell)
+powershell -ExecutionPolicy Bypass -File scripts/publish.ps1 -Message "Update Q&amp;A pages"
+# 또는 macOS/Linux:
+bash scripts/publish.sh "Update Q&amp;A pages"</pre>
+      </div>
+
+      <h3>③ 페이지 JSON 핵심 구조 (본문 + 해설편 심화 분리)</h3>
+      <div class="code-wrap">
+        <button class="copy-btn" type="button" data-copy="cmd3">복사</button>
+        <pre class="code-box" id="cmd3">{
+  "page": 12,
+  "part": "Ⅰ 시",
+  "step": "유형 연습",
+  "day": "Day 01",
+  "type": "작품 지문",
+  "title": "작품 제목",
+  "summary": "페이지 한 줄 요약",
+  "paragraphs": [
+    {
+      "id": "p012-1",
+      "label": "1연 (행별 이해)",
+      "topic": "소주제",
+      "qa": [
+        { "tag": "행별 이해", "q": "질문...", "a": "답변...", "evidence": "지문 원문 근거" },
+        { "tag": "상징·함축", "q": "상징 의미 질문...", "a": "답변...", "evidence": "지문 원문 근거" }
+      ]
+    },
+    {
+      "id": "p012-exp",
+      "source": "explanation",
+      "expPages": "해설 p.2~3",
+      "label": "해설편 심화 문답",
+      "topic": "입체 첨삭·이것이 핵심!·오답 함정",
+      "qa": [
+        { "tag": "해설편 심화", "q": "해설편 핵심 질문...", "a": "답변...", "evidence": "해설 p.2 〈이것이 핵심!〉" }
+      ]
+    }
+  ]
+}</pre>
+      </div>
+    </section>
+
+    <section class="repro-section">
+      <h2>4. 데이터 파일 직접 접근 (142개 페이지 JSON)</h2>
+      <p style="margin:0 0 10px;font-size:14px;color:var(--text-sub);">
+        전체 페이지 색인은 <a href="data/manifest.json" target="_blank">data/manifest.json</a>에서 JSON 형태로 바로 가져올 수 있으며,
+        각 페이지는 <code>data/pages/p010.json</code> ~ <code>data/pages/p171.json</code> 경로로 직접 조회할 수 있습니다.
+      </p>
+      <div id="liveUpdated" style="font-size:12.5px;color:var(--text-sub);">매니페스트 실시간 동기화 확인 중...</div>
+    </section>
+  </div>
+
+  <script>
+    document.querySelectorAll(".copy-btn").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const target = document.getElementById(btn.dataset.copy);
+        if (!target) return;
+        try {
+          await navigator.clipboard.writeText(target.textContent);
+          const prev = btn.textContent;
+          btn.textContent = "복사됨 ✓";
+          setTimeout(() => (btn.textContent = prev), 1500);
+        } catch {
+          btn.textContent = "복사 실패";
+        }
+      });
+    });
+
+    fetch(`data/manifest.json?t=${Date.now()}`)
+      .then((r) => r.json())
+      .then((m) => {
+        document.getElementById("kpiPages").textContent = `${m.pageCount}p`;
+        document.getElementById("kpiParas").textContent = `${m.totalParagraphs}개`;
+        document.getElementById("kpiTotalQA").textContent = `${m.totalQA}개`;
+        document.getElementById("kpiExpQA").textContent = `${m.totalExpQA || 0}개`;
+        document.getElementById("liveUpdated").textContent =
+          `실시간 매니페스트 동기화 완료 · 최근 업데이트: ${m.updatedAt}`;
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>

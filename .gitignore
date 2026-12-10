@@ -1,0 +1,13 @@
+# Copyrighted source PDFs & rendered scan images (never commit publicly)
+*.pdf
+rendered_pages/
+hs1_pages/
+hs1_ans_pages/
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
